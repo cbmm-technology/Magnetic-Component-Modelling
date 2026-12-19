@@ -1,4 +1,4 @@
-# Magnetic-Component-Modelling
+# Magnetic Component Modelling
 
 Representing a nanocrystalline core in a component model is challenging. Tape-wound structures have manufacturing anisotropies, and commercial datasheets rarely include high-frequency properties.
 
